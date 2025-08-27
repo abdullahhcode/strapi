@@ -1,0 +1,26 @@
+﻿# Node / package managers
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+
+# Strapi
+.cache/
+.build/
+.build-dev/
+.tmp/
+dist/
+build/
+exports/
+.strapi/
+data/
+database/*
+!database/*.example
+.env
+.env.*
+
+# App artifacts
+coverage/
+logs/
+*.log
+
